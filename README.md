@@ -1,2 +1,10 @@
 # 3d_gym
 
+rigidbody
+![](./screenshots/video1.gif)
+
+map
+![](./screenshots/screenshot1.png)
+
+animatie
+![](./screenshots/video2.gif)
