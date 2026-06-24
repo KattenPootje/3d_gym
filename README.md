@@ -11,3 +11,6 @@ animatie
 
 animatie2
 ![](./screenshots/video3.gif)
+
+animatie3
+![](./screenshots/KLAAR.gif)
